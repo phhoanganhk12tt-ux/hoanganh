@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>hoanganh</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<style>
+/* =================== HEADER =================== */
+.dautrang{
+    height: 200px;
+    background-color: #fff;
+}
+.dautrang img{
+    height: 200px;
+    width: 100%;
+    object-fit: contain;
+}
+
+/* =================== SLIDER =================== */
+.slide-img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+.right-box {
+    background: linear-gradient(135deg, #3a7bd5, #295ab5);
+    height: 480px;
+    padding: 50px 40px;
+    color: #fff;
+}
+.slide-date { font-size: 16px; opacity: 0.85; margin-bottom: 15px; }
+.slide-title { font-size: 28px; font-weight: 700; margin-bottom: 10px; line-height: 1.3; }
+.slide-desc { font-size: 20px; line-height: 1.5; opacity: 0.95; }
+
+.dots span {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin: 4px;
+    background: #fff;
+    opacity: 0.4;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.dots .active {
+    width: 12px;
+    height: 12px;
+    opacity: 1;
+}
+
+/* =================== NEWS =================== */
+.news-title { font-size: 28px; font-weight: 700; color: #265db6; }
+.news-tab { font-size: 20px; cursor: pointer; margin-left:10px; }
+
+.main-news-img {
+    width: 100%;
+    border-radius: 12px;
+    height: 330px;
+    object-fit: cover;
+}
+.main-news-title { font-size: 20px; font-weight: 700; margin-top: 15px; }
+.main-news-desc { font-size: 16px; color: #444; }
+
+.news-list { list-style: none; padding-left: 0; }
+.news-list li {
+    font-size: 18px;
+    margin-bottom: 18px;
+    padding-left: 30px;
+    position: relative;
+}
+.news-list li::before {
+    content: "✳";
+    color: #265db6;
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 20px;
+}
+
+/* =================== ICON & ACTIVITY =================== */
+.icon-box img{
+    height: 70px;
+    width: 70px;
+    object-fit: contain;
+}
+.icon-title{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.activity-img{
+    width: 100%;
+    height: 300px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.notice-box {
+    background: #e8f3ff;
+    padding: 25px;
+    border-radius: 12px;
+    height: 100%;
+}
+.notice-title{
+    font-size: 24px;
+    font-weight: 700;
+    color: #265db6;
+}
+.notice-item{
+    font-size: 17px;
+    margin-bottom: 20px;
+    padding-left: 28px;
+    position: relative;
+}
+.notice-item::before{
+    content:"⚠";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 18px;
+    color: red;
+}
+
+/* =================== MOBILE =================== */
+@media(max-width:768px){
+    .right-box{ height: auto; padding: 25px; }
+    .slide-img{ height: 300px; }
+    .activity-img{ height: 230px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGO -->
+<div class="container-fluid">
+    <div class="row dautrang">
+        <div class="col-sm-12"><img src="./img/logo.png" alt=""></div>
+    </div>
+</div>
+
+<!-- MENU -->
+<div class="container-fluid p-0">
+<nav class="navbar navbar-expand-lg navbar-dark bg-info px-3">
+    <a class="navbar-brand d-lg-none fw-bold text-white" href="#">Menu</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 w-100 d-flex justify-content-between">
+            <li class="nav-item"><a class="nav-link text-white" href="#">Trang chủ</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">Giới thiệu</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">Đào tạo</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">Khoa học Công nghệ</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">Hợp tác quốc tế</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">Hội đồng - Đảng - Đoàn thể</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">Đảm bảo chất lượng</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">Tin tức & Sự kiện</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#">Thông tin tra cứu</a></li>
+        </ul>
+    </div>
+</nav>
+</div>
+
+<!-- BANNER -->
+<div class="container-fluid">
+    <img src="./img/bander20-11.png" class="w-100" alt="">
+</div>
+
+<!-- SLIDER 8 ẢNH -->
+<div class="container-fluid slider-wrapper mt-4">
+    <div class="row">
+        <div class="col-md-7 p-0">
+            <img id="slide-image" src="" class="img-fluid slide-img" alt="">
+        </div>
+        <div class="col-md-5 right-box d-flex flex-column justify-content-center">
+            <div class="slide-date" id="slide-date"></div>
+            <div class="slide-title" id="slide-title"></div>
+            <div class="slide-desc" id="slide-desc"></div>
+            <a id="slide-btn" class="btn btn-light px-4 mt-4">Xem thêm →</a>
+            <div class="dots text-center mt-4" id="dots"></div>
+        </div>
+    </div>
+</div>
+
+<!-- TIN ĐẠI HỌC -->
+<div class="container-fluid mt-5">
+    <div class="row mb-3">
+        <h3 class="news-title col-auto">Tin đại học Thái Nguyên</h3>
+        <span class="news-tab col-auto">Tin các đơn vị</span>
+        <span class="news-tab col-auto">Sự kiện sắp diễn ra</span>
+    </div>
+    <div class="row">
+        <div class="col-md-7">
+            <img src="./img/anh11.jpg" class="main-news-img">
+            <h4 class="main-news-title">Giám đốc Đại học Thái Nguyên dự Lễ Công bố...</h4>
+            <p class="main-news-desc">Sáng 20/11, Đại học Thái Nguyên dự Lễ Công bố...</p>
+        </div>
+        <div class="col-md-5">
+            <ul class="news-list">
+                <li>Bộ Tư lệnh Quân khu 1 chúc mừng Đại học Thái Nguyên nhân kỷ niệm Ngày Nhà giáo Việt Nam 20/11</li>
+                <li>Trao giải Cuộc thi Tiếng Anh Sinh viên Đại học Thái Nguyên - Giáo dục hội nhập, Tương lai toàn cầu - The Amazing Voice 2025</li>
+                <li>Đại học Thái Nguyên tổ chức Chương trình chào mừng Ngày Nhà giáo Việt Nam 20/11 và ra mắt ứng dụng S-TNU - Sinh viên Số</li>
+                <li>Đại học Thái Nguyên khẳng định vị thế trong Top đơn vị có nhiều Giáo sư, Phó Giáo sư năm 2025</li>
+                <li>Thư chúc mừng của Giám đốc Đại học Thái Nguyên nhân Ngày Nhà giáo Việt Nam 20/11</li>
+                <li>Ứng dụng S-TNU: Bước tiến quan trọng trong hành trình chuyển đổi số của Đại học Thái Nguyên</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- HOẠT ĐỘNG & THÔNG BÁO -->
+<div class="container-fluid mt-5">
+    <div class="row text-center">
+        <div class="col-4 col-md-2 icon-box mb-4"><img src="./img/tt.png"><div class="icon-title">Thông tin tuyển sinh</div></div>
+        <div class="col-4 col-md-2 icon-box mb-4"><img src="./img/lct.png"><div class="icon-title">Lịch công tác</div></div>
+        <div class="col-4 col-md-2 icon-box mb-4"><img src="./img/qlvb.png"><div class="icon-title">Quản lý văn bản</div></div>
+        <div class="col-4 col-md-2 icon-box mb-4"><img src="./img/qlcb.png"><div class="icon-title">Quản lý cán bộ</div></div>
+        <div class="col-4 col-md-2 icon-box mb-4"><img src="./img/qlkh.png"><div class="icon-title">Quản lý khoa học</div></div>
+        <div class="col-4 col-md-2 icon-box mb-4"><img src="./img/tnu.png"><div class="icon-title">Mysite TNU</div></div>
+    </div>
+
+    <div class="row mt-3">
+        <div class="col-md-8">
+            <h3 class="news-title">Tin hoạt động</h3>
+            <div class="row mt-3">
+                <div class="col-md-6 mb-4">
+                    <img class="activity-img" src="./img/cddh.jpg">
+                    <h5 class="mt-2 fw-bold">Công đoàn Đại học Thái Nguyên chỉ đạo...</h5>
+                    <p>Ngày 10/11/2025, Công đoàn Đại học Thái Nguyên dự...</p>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <img class="activity-img" src="./img/ktds1.jpg">
+                    <h5 class="mt-2 fw-bold">Khối thi đua số 1 trực thuộc Công đoàn...</h5>
+                    <p>Chiều 09/11/2025, trong khuôn khổ chương trình...</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="notice-box">
+                <h4 class="notice-title">Thông báo</h4>
+                <div class="notice-item">Trang thông tin luận án của nghiên cứu sinh...</div>
+                <div class="notice-item">Thông báo về việc tổ chức bảo vệ luận án...</div>
+                <div class="notice-item">Thông báo tổ chức họp Hội đồng đánh giá...</div>
+                <div class="notice-item">Thông báo nghiệm thu cấp cơ sở đề tài...</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+/* =================== SLIDER 8 ẢNH =================== */
+const dataSlide=[
+    {img:"img/anh1.jpg", date:"19/11/2025", title:"Đại học Thái Nguyên tổ chức Chương trình chào mừng Ngày Nhà giáo Việt Nam 20/11 và ra mắt ứng dụng S-TNU", desc:"", btn:"#"},
+    {img:"img/anh2.jpg", date:"18/11/2025", title:"Đại học Thái Nguyên khẳng định vị thế trong Top đơn vị có nhiều Giáo sư, Phó Giáo sư năm 2025", desc:"", btn:"#"},
+    {img:"img/anh3.jpg", date:"10/11/2025", title:"Thư chúc mừng của Giám đốc Đại học Thái Nguyên nhân Ngày Nhà giáo Việt Nam 20/11", desc:"", btn:"#"},
+    {img:"img/anh4.jpg", date:"05/11/2025", title:"Ứng dụng S-TNU: Bước tiến quan trọng trong hành trình chuyển đổi số của Đại học Thái Nguyên", desc:"", btn:"#"},
+    {img:"img/anh5.jpg", date:"01/11/2025", title:"Đại học Thái Nguyên triển khai kho tài nguyên giáo dục mở, kết nối tri thức liên trường", desc:"", btn:"#"},
+    {img:"img/anh6.jpg", date:"28/10/2025", title:"Đại học Thái Nguyên: 8 điển hình tiên tiến được biểu dương tại Lễ kỷ niệm Ngày Nhà giáo Việt Nam 20/11 và Đại hội Thi đua yêu nước ngành Giáo dục lần thứ VIII (2025-2030)", desc:"", btn:"#"},
+    {img:"img/anh7.jpg", date:"22/10/2025", title:"Đại học Thái Nguyên tham dự Hội nghị Hán ngữ Thế giới năm 2025 tại Bắc Kinh, Trung Quốc", desc:"", btn:"#"},
+    {img:"img/anh8.jpg", date:"15/10/2025", title:"Sinh viên Phân hiệu Đại học Thái Nguyên tại tỉnh Lào Cai (đội thi Liên hiệp các tổ chức Hữu nghị tỉnh Lào Cai) giành giải Nhất Cuộc thi hùng biện Tiếng Trung toàn quốc năm 2025", desc:"", btn:"#"}
+];
+
+let index=0;
+function showSlide(i){
+    document.getElementById("slide-image").src=dataSlide[i].img;
+    document.getElementById("slide-date").innerHTML=dataSlide[i].date;
+    document.getElementById("slide-title").innerHTML=dataSlide[i].title;
+    document.getElementById("slide-desc").innerHTML=dataSlide[i].desc;
+    document.getElementById("slide-btn").href=dataSlide[i].btn;
+    document.querySelectorAll("#dots span").forEach((dot,n)=>{
+        dot.classList.toggle("active",n===i);
+    });
+}
+
+// tạo dots
+const dotWrap=document.getElementById("dots");
+dataSlide.forEach((_,i)=>{
+    let dot=document.createElement("span");
+    dot.onclick=()=>{index=i; showSlide(i)};
+    dotWrap.appendChild(dot);
+});
+
+showSlide(index);
+
+// auto chạy
+setInterval(()=>{
+    index=(index+1)%dataSlide.length;
+    showSlide(index);
+},5000);
+</script>
+
+</body>
+</html>
+
